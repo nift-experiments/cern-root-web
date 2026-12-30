@@ -3,9 +3,10 @@
   {
    "name": "missing_page",
    "detected": true,
-   "issue_count": 44,
+   "issue_count": 151,
    "issue_types": [
     "broken_internal_link",
+    "missing_image",
     "missing_routes",
     "search_membership",
     "sitemap_coverage",
@@ -15,71 +16,79 @@
   {
    "name": "alter_heading",
    "detected": true,
-   "issue_count": 1,
+   "issue_count": 108,
    "issue_types": [
-    "missing_heading"
+    "missing_heading",
+    "missing_image"
    ]
   },
   {
    "name": "alter_code",
    "detected": true,
-   "issue_count": 1,
+   "issue_count": 108,
    "issue_types": [
-    "missing_code_block"
+    "missing_code_block",
+    "missing_image"
    ]
   },
   {
    "name": "break_link",
    "detected": true,
-   "issue_count": 1,
+   "issue_count": 108,
    "issue_types": [
-    "broken_internal_link"
+    "broken_internal_link",
+    "missing_image"
    ]
   },
   {
    "name": "break_anchor",
    "detected": true,
-   "issue_count": 1,
+   "issue_count": 108,
    "issue_types": [
-    "broken_anchor"
+    "broken_anchor",
+    "missing_image"
    ]
   },
   {
    "name": "alter_doi",
    "detected": true,
-   "issue_count": 1,
+   "issue_count": 108,
    "issue_types": [
-    "missing_doi"
+    "missing_doi",
+    "missing_image"
    ]
   },
   {
    "name": "alter_release_version",
    "detected": true,
-   "issue_count": 1,
+   "issue_count": 108,
    "issue_types": [
+    "missing_image",
     "missing_release_version"
    ]
   },
   {
    "name": "remove_search_record",
    "detected": true,
-   "issue_count": 1,
+   "issue_count": 108,
    "issue_types": [
+    "missing_image",
     "search_membership"
    ]
   },
   {
    "name": "invalid_search_record",
    "detected": true,
-   "issue_count": 1,
+   "issue_count": 108,
    "issue_types": [
-    "invalid_search_record"
+    "invalid_search_record",
+    "missing_image"
    ]
   },
   {
    "name": "missing_image",
    "detected": true,
-   "issue_count": 1,
+   "issue_count": 108,
    "issue_types": [
     "missing_image"
    ]
@@ -87,16 +96,18 @@
   {
    "name": "remove_sitemap",
    "detected": true,
-   "issue_count": 1,
+   "issue_count": 108,
    "issue_types": [
+    "missing_image",
     "missing_sitemap"
    ]
   },
   {
    "name": "missing_title",
    "detected": true,
-   "issue_count": 1,
+   "issue_count": 108,
    "issue_types": [
+    "missing_image",
     "missing_title"
    ]
   }

@@ -1,13 +1,15 @@
 {
  "repo": "cern-root-web",
  "mode": "faithful",
- "host": "local workstation (not Linode-certified)",
+ "host": "Linode g6-dedicated-4 Round 2 raw samples (no 95% CI); Round 1 local measurements in campaign archive",
  "summary": {
-  "cold": 3.389,
-  "noop": 0.431,
-  "edit": 0.367,
-  "template": 0.493
+  "linode_cold": 6.611,
+  "linode_noop": 0.802,
+  "linode_edit": 0.905,
+  "linode_template": 0.955,
+  "linode_jekyll_wall": 10.67,
+  "local_cold_round1": 3.389
  },
- "details": "Local workstation medians: cold full 3.389 s (prepare 3.244 s, build 0.144 s), settled no-change 0.431 s (0 pages on settled runs; first post-cold pass rebuilt 275 release pages, recorded honestly), single doc edit 0.367 s (1 page), template edit 0.493 s (530 pages).",
+ "details": "Round 2 Linode (raw samples, no 95% CI): cold 6.61 s vs Jekyll 10.67-12.59 s wall; settled no-change 0.802 s with 0 rebuilt in all 5 samples; doc edit 0.905 s (1 page); template edit 0.955 s (530 pages). Public 119.33 MB; generated 7.04 MB; search 1.67 MB. The Round 1 275-page first no-change rebuild was fixed and is no longer observed.",
  "source": "cern-campaign/evidence"
 }

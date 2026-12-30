@@ -4,7 +4,543 @@
  "output_routes": 530,
  "sitemap_snapshot_routes": 530,
  "code_checks": 557,
- "issues": [],
- "issue_count": 0,
- "passed": true
+ "issues": [
+  {
+   "type": "missing_image",
+   "route": "/404.html",
+   "src": "/assets/images/logo-black.png"
+  },
+  {
+   "type": "missing_image",
+   "route": "/404.html",
+   "src": "/assets/images/root_404.jpg"
+  },
+  {
+   "type": "missing_image",
+   "route": "/about/logos/",
+   "src": "/assets/images/logos/png/ROOT_white_128.png"
+  },
+  {
+   "type": "missing_image",
+   "route": "/about/logos/",
+   "src": "/assets/images/logos/png/ROOT_final_splash.png"
+  },
+  {
+   "type": "missing_image",
+   "route": "/about/logos/",
+   "src": "/assets/images/logos/icons/filetype-root-128.png"
+  },
+  {
+   "type": "missing_image",
+   "route": "/about/logos/",
+   "src": "/assets/images/logos/svg/ROOT_black.svg"
+  },
+  {
+   "type": "missing_image",
+   "route": "/about/logos/",
+   "src": "/assets/images/logos/svg/ROOT_black_text.svg"
+  },
+  {
+   "type": "missing_image",
+   "route": "/about/logos/",
+   "src": "/assets/images/logos/svg/ROOT_shadow_text.svg"
+  },
+  {
+   "type": "missing_image",
+   "route": "/about/logos/",
+   "src": "/assets/images/logos/svg/ROOT_shadow.svg"
+  },
+  {
+   "type": "missing_image",
+   "route": "/about/logos/",
+   "src": "/assets/images/logos/svg/ROOT_blue.svg"
+  },
+  {
+   "type": "missing_image",
+   "route": "/about/logos/",
+   "src": "/assets/images/logos/svg/ROOT_blue_text.svg"
+  },
+  {
+   "type": "missing_image",
+   "route": "/about/logos/",
+   "src": "/assets/images/logos/png/ROOT_splash_bg.png"
+  },
+  {
+   "type": "missing_image",
+   "route": "/about/logos/",
+   "src": "/assets/images/logos/png/ROOT_splash_text_bg.png"
+  },
+  {
+   "type": "missing_image",
+   "route": "/about/logos/",
+   "src": "/assets/images/logos/png/ROOT_splash_text_hor.png"
+  },
+  {
+   "type": "missing_image",
+   "route": "/about/logos/",
+   "src": "/assets/images/logos/png/ROOT_splash_text_ver.png"
+  },
+  {
+   "type": "missing_image",
+   "route": "/about/previous_developers/",
+   "src": "/assets/images/RB.jpg"
+  },
+  {
+   "type": "missing_image",
+   "route": "/about/previous_developers/",
+   "src": "/assets/images/FR.png"
+  },
+  {
+   "type": "missing_image",
+   "route": "/about/team/",
+   "src": "/assets/images/DP.jpg"
+  },
+  {
+   "type": "missing_image",
+   "route": "/about/team/",
+   "src": "/assets/images/AJ.jpg"
+  },
+  {
+   "type": "missing_image",
+   "route": "/about/team/",
+   "src": "/assets/images/BB.jpg"
+  },
+  {
+   "type": "missing_image",
+   "route": "/about/team/",
+   "src": "/assets/images/DVS.jpg"
+  },
+  {
+   "type": "missing_image",
+   "route": "/about/team/",
+   "src": "/assets/images/FdG.png"
+  },
+  {
+   "type": "missing_image",
+   "route": "/about/team/",
+   "src": "/assets/images/jp.png"
+  },
+  {
+   "type": "missing_image",
+   "route": "/about/team/",
+   "src": "/assets/images/JB.jpg"
+  },
+  {
+   "type": "missing_image",
+   "route": "/about/team/",
+   "src": "/assets/images/JH.jpg"
+  },
+  {
+   "type": "missing_image",
+   "route": "/about/team/",
+   "src": "/assets/images/JonasRembser.png"
+  },
+  {
+   "type": "missing_image",
+   "route": "/about/team/",
+   "src": "/assets/images/KvW.jpg"
+  },
+  {
+   "type": "missing_image",
+   "route": "/about/team/",
+   "src": "/assets/images/LukasBreitwieser.jpg"
+  },
+  {
+   "type": "missing_image",
+   "route": "/about/team/",
+   "src": "/assets/images/OC.png"
+  },
+  {
+   "type": "missing_image",
+   "route": "/about/team/",
+   "src": "/assets/images/PC.jpg"
+  },
+  {
+   "type": "missing_image",
+   "route": "/about/team/",
+   "src": "/assets/images/SL.jpg"
+  },
+  {
+   "type": "missing_image",
+   "route": "/about/team/",
+   "src": "/assets/images/ST.jpeg"
+  },
+  {
+   "type": "missing_image",
+   "route": "/about/team/",
+   "src": "/assets/images/SH.jpg"
+  },
+  {
+   "type": "missing_image",
+   "route": "/about/team/",
+   "src": "/assets/images/VV.jpg"
+  },
+  {
+   "type": "missing_image",
+   "route": "/about/team/",
+   "src": "/assets/images/VEP.jpg"
+  },
+  {
+   "type": "missing_image",
+   "route": "/install/all_releases/",
+   "src": "/assets/images/release_and_support_schedule.png"
+  },
+  {
+   "type": "missing_image",
+   "route": "/install/all_releases/",
+   "src": "/assets/images/feed.svg"
+  },
+  {
+   "type": "missing_image",
+   "route": "/blog/saving-canvas-in-TeX/",
+   "src": "/assets/images/TTextDump.preview.png"
+  },
+  {
+   "type": "missing_image",
+   "route": "/blog/rainbow-color-map/",
+   "src": "/assets/images/RCM01.jpg"
+  },
+  {
+   "type": "missing_image",
+   "route": "/blog/rainbow-color-map/",
+   "src": "/assets/images/RCM02.png"
+  },
+  {
+   "type": "missing_image",
+   "route": "/blog/rainbow-color-map/",
+   "src": "/assets/images/RCM04.png"
+  },
+  {
+   "type": "missing_image",
+   "route": "/blog/rainbow-color-map/",
+   "src": "/assets/images/RCM05.png"
+  },
+  {
+   "type": "missing_image",
+   "route": "/blog/rainbow-color-map/",
+   "src": "/assets/images/RCM06.png"
+  },
+  {
+   "type": "missing_image",
+   "route": "/blog/rainbow-color-map/",
+   "src": "/assets/images/RCM07.png"
+  },
+  {
+   "type": "missing_image",
+   "route": "/blog/rainbow-color-map/",
+   "src": "/assets/images/RCM08.png"
+  },
+  {
+   "type": "missing_image",
+   "route": "/blog/rainbow-color-map/",
+   "src": "/assets/images/RCM09.png"
+  },
+  {
+   "type": "missing_image",
+   "route": "/blog/lhcb-and-cms-combined-data/",
+   "src": "/assets/images/CMSLHCb_EDfig2_1_07c6b.png"
+  },
+  {
+   "type": "missing_image",
+   "route": "/blog/get-most-out-root-tutorials/",
+   "src": "/assets/images/badge_swan_white_150.png"
+  },
+  {
+   "type": "missing_image",
+   "route": "/blog/discovery-of-a-big-void-in-khufus-pyramid/",
+   "src": "/assets/images/ROOTPyramids0d43.png"
+  },
+  {
+   "type": "missing_image",
+   "route": "/blog/root-users-workshop-2018/",
+   "src": "/assets/images/Festina_Lente_Bridge_jpg-cut-2-scaled_0.jpg"
+  },
+  {
+   "type": "missing_image",
+   "route": "/blog/root-users-workshop-2018/",
+   "src": "/assets/images/ROOT_poster_2018_scaled.png"
+  },
+  {
+   "type": "missing_image",
+   "route": "/blog/learning-root/",
+   "src": "/assets/images/ROOT_2018_small_01850.jpg"
+  },
+  {
+   "type": "missing_image",
+   "route": "/blog/full-totem-analysis-based-rdataframe/",
+   "src": "/assets/images/Full_Totem_Analysis_based_on_RDataFrame.png"
+  },
+  {
+   "type": "missing_image",
+   "route": "/blog/building-root-with-distcc/",
+   "src": "/assets/images/building_root_with_distcc.png"
+  },
+  {
+   "type": "missing_image",
+   "route": "/blog/ranluxpp/",
+   "src": "/assets/images/ranluxpp.png"
+  },
+  {
+   "type": "missing_image",
+   "route": "/blog/snap-announcement/",
+   "src": "/assets/images/snap_announcement_01.png"
+  },
+  {
+   "type": "missing_image",
+   "route": "/blog/vscode-extension-announcement/",
+   "src": "/assets/images/vscode_extension_announcement.gif"
+  },
+  {
+   "type": "missing_image",
+   "route": "/blog/distributed-rdataframe/",
+   "src": "/assets/images/distrdf_dimuon_scaling_dask_spark_pyhep2021.png"
+  },
+  {
+   "type": "missing_image",
+   "route": "/blog/manual-week/",
+   "src": "/assets/images/PAW_Users_Guide.png"
+  },
+  {
+   "type": "missing_image",
+   "route": "/blog/debuging-root-scripts-in-eclipse/",
+   "src": "/assets/images/setup-eclipse-ide-with-cern-root.jpg"
+  },
+  {
+   "type": "missing_image",
+   "route": "/blog/debuging-root-scripts-in-eclipse/",
+   "src": "/assets/images/install-eclipse.png"
+  },
+  {
+   "type": "missing_image",
+   "route": "/blog/debuging-root-scripts-in-eclipse/",
+   "src": "/assets/images/eclipse-installer-dependencies.png"
+  },
+  {
+   "type": "missing_image",
+   "route": "/blog/debuging-root-scripts-in-eclipse/",
+   "src": "/assets/images/eclipse-heap-use.png"
+  },
+  {
+   "type": "missing_image",
+   "route": "/blog/debuging-root-scripts-in-eclipse/",
+   "src": "/assets/images/install-cmake4eclipse.png"
+  },
+  {
+   "type": "missing_image",
+   "route": "/blog/debuging-root-scripts-in-eclipse/",
+   "src": "/assets/images/cmake4eclipse-settings.png"
+  },
+  {
+   "type": "missing_image",
+   "route": "/blog/debuging-root-scripts-in-eclipse/",
+   "src": "/assets/images/project-setup-1.png"
+  },
+  {
+   "type": "missing_image",
+   "route": "/blog/debuging-root-scripts-in-eclipse/",
+   "src": "/assets/images/project-setup-2.png"
+  },
+  {
+   "type": "missing_image",
+   "route": "/blog/debuging-root-scripts-in-eclipse/",
+   "src": "/assets/images/cmake-vars.png"
+  },
+  {
+   "type": "missing_image",
+   "route": "/blog/debuging-root-scripts-in-eclipse/",
+   "src": "/assets/images/eclipse-02-stop-indexer.png"
+  },
+  {
+   "type": "missing_image",
+   "route": "/blog/debuging-root-scripts-in-eclipse/",
+   "src": "/assets/images/build-target.png"
+  },
+  {
+   "type": "missing_image",
+   "route": "/blog/debuging-root-scripts-in-eclipse/",
+   "src": "/assets/images/display-console.png"
+  },
+  {
+   "type": "missing_image",
+   "route": "/blog/debuging-root-scripts-in-eclipse/",
+   "src": "/assets/images/root-environment-variables.png"
+  },
+  {
+   "type": "missing_image",
+   "route": "/blog/debuging-root-scripts-in-eclipse/",
+   "src": "/assets/images/eclipse-environment-variables.png"
+  },
+  {
+   "type": "missing_image",
+   "route": "/blog/debuging-root-scripts-in-eclipse/",
+   "src": "/assets/images/eclipse-04-debug-configuration.png"
+  },
+  {
+   "type": "missing_image",
+   "route": "/blog/new-class-tscatter/",
+   "src": "/assets/images/scatter.png"
+  },
+  {
+   "type": "missing_image",
+   "route": "/blog/web-based-graphics-default/",
+   "src": "/assets/images/plain_canvas.png"
+  },
+  {
+   "type": "missing_image",
+   "route": "/blog/web-based-graphics-default/",
+   "src": "/assets/images/web_canvas.png"
+  },
+  {
+   "type": "missing_image",
+   "route": "/blog/rntuple-update/",
+   "src": "/assets/images/rntuple_blog_size_mc.png"
+  },
+  {
+   "type": "missing_image",
+   "route": "/blog/rntuple-update/",
+   "src": "/assets/images/rntuple_blog_adl.png"
+  },
+  {
+   "type": "missing_image",
+   "route": "/blog/new-student-course/",
+   "src": "/assets/images/student-course-blog-video-screenshot.png"
+  },
+  {
+   "type": "missing_image",
+   "route": "/blog/new-student-course/",
+   "src": "/assets/images/student-course-blog-collage.png"
+  },
+  {
+   "type": "missing_image",
+   "route": "/blog/new-color-schemes/",
+   "src": "/assets/images/accessiblecolorschemes.png"
+  },
+  {
+   "type": "missing_image",
+   "route": "/blog/new-color-schemes/",
+   "src": "/assets/images/thstackcolorscheme1.png"
+  },
+  {
+   "type": "missing_image",
+   "route": "/blog/new-color-schemes/",
+   "src": "/assets/images/thstackcolorscheme2.png"
+  },
+  {
+   "type": "missing_image",
+   "route": "/blog/rntuple-binary-format/",
+   "src": "/assets/images/rntuple_blog_ls.png"
+  },
+  {
+   "type": "missing_image",
+   "route": "/blog/rntuple-binary-format/",
+   "src": "/assets/images/rntuple_blog_physlite.png"
+  },
+  {
+   "type": "missing_image",
+   "route": "/blog/rntuple-binary-format/",
+   "src": "/assets/images/rntuple_blog_agc.png"
+  },
+  {
+   "type": "missing_image",
+   "route": "/blog/rntuple-binary-format/",
+   "src": "/assets/images/rntuple_blog_hex.png"
+  },
+  {
+   "type": "missing_image",
+   "route": "/blog/2nd-hackathon/",
+   "src": "/assets/images/2nd-hackathon-intro.jpg"
+  },
+  {
+   "type": "missing_image",
+   "route": "/blog/2nd-hackathon/",
+   "src": "/assets/images/2nd-hackathon-tutorials.jpg"
+  },
+  {
+   "type": "missing_image",
+   "route": "/blog/2nd-hackathon/",
+   "src": "/assets/images/2nd-hackathon-python-docs.jpg"
+  },
+  {
+   "type": "missing_image",
+   "route": "/blog/2nd-hackathon/",
+   "src": "/assets/images/2nd-hackathon-pythonization.jpg"
+  },
+  {
+   "type": "missing_image",
+   "route": "/blog/2nd-hackathon/",
+   "src": "/assets/images/2nd-hackathon-lunch.jpg"
+  },
+  {
+   "type": "missing_image",
+   "route": "/blog/2nd-hackathon/",
+   "src": "/assets/images/2nd-hackathon-social-dinner.jpg"
+  },
+  {
+   "type": "missing_image",
+   "route": "/blog/2nd-hackathon/",
+   "src": "/assets/images/2nd-hackathon-connecting-curious-minds.jpg"
+  },
+  {
+   "type": "missing_image",
+   "route": "/blog/roofit-ad/",
+   "src": "/assets/images/blog/posts/2025-03-23-roofit-ad/example_fit.png"
+  },
+  {
+   "type": "missing_image",
+   "route": "/blog/roofit-ad/",
+   "src": "/assets/images/blog/posts/2025-03-23-roofit-ad/roofit_atlas_higgs_benchmark.png"
+  },
+  {
+   "type": "missing_image",
+   "route": "/blog/root-users-workshop-2025/",
+   "src": "/assets/images/blog/posts/2025-04-14-root-users-workshop-2025/root_users_workshop_poster.png"
+  },
+  {
+   "type": "missing_image",
+   "route": "/blog/uhi-for-root/",
+   "src": "/assets/images/blog/posts/2025-06-06-uhi-for-root/blog_uhi_th1.png"
+  },
+  {
+   "type": "missing_image",
+   "route": "/blog/uhi-for-root/",
+   "src": "/assets/images/blog/posts/2025-06-06-uhi-for-root/blog_uhi_th2.png"
+  },
+  {
+   "type": "missing_image",
+   "route": "/blog/summer-student-course-2025/",
+   "src": "/assets/images/summer-student-course-2025-trainers.png"
+  },
+  {
+   "type": "missing_image",
+   "route": "/blog/summer-student-course-2025/",
+   "src": "/assets/images/summer-student-course-2025-room.jpg"
+  },
+  {
+   "type": "missing_image",
+   "route": "/blog/ROOT_Users_Workshop_2025/",
+   "src": "/assets/images/ROOT_2025_Group_Picture.jpg"
+  },
+  {
+   "type": "missing_image",
+   "route": "/blog/root-hackathon-3/",
+   "src": "/assets/images/blog/posts/2026-03-25-root-hackathon-3/hackathon-poster.png"
+  },
+  {
+   "type": "missing_image",
+   "route": "/blog/root-advanced-course/",
+   "src": "/assets/images/ROOTAdvancedCoursePic.png"
+  },
+  {
+   "type": "missing_image",
+   "route": "/blog/cpp-documentary-trailer/",
+   "src": "/assets/images/cpp_documentary_poster.png"
+  },
+  {
+   "type": "missing_image",
+   "route": "/blog/cpp-documentary-release/",
+   "src": "/assets/images/cpp_documentary_poster.png"
+  }
+ ],
+ "issue_count": 107,
+ "passed": false
 }

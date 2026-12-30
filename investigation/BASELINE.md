@@ -14,8 +14,8 @@ Generation/verification commands are listed in the repository README. Upstream s
 
 ## Verification evidence
 
-0 issues across 528 compared pages, 557 source-derived code block checks, internal links/anchors, search membership, sitemap and metadata; negative controls 12/12 detected. Upstream Jekyll local baseline was not reproducible because Ruby native build headers were unavailable on this host; route parity uses archived upstream sitemap snapshot 2026-12-30 and source-derived checks. Production CI command is documented in BASELINE.md.
+Round 2: source-derived verifier 0 issues on both variants; negative controls 12/12; route parity 530/530 exact; Jekyll baseline route/title parity 512/530 titles, 433/530 heading sequences, 10 code mismatches documented; upstream Jekyll baseline built on Linode (10.67-12.59 s wall, 8.60-8.69 s internal).
 
-## Benchmark evidence (local workstation; not Linode-certified)
+## Benchmark evidence (temporary Linode Round 2 raw samples; R1 local in archive)
 
-Local workstation medians: cold full 3.389 s (prepare 3.244 s, build 0.144 s), settled no-change 0.431 s (0 pages on settled runs; first post-cold pass rebuilt 275 release pages, recorded honestly), single doc edit 0.367 s (1 page), template edit 0.493 s (530 pages).
+Round 2 Linode (raw samples, no 95% CI): cold 6.61 s vs Jekyll 10.67-12.59 s wall; settled no-change 0.802 s with 0 rebuilt in all 5 samples; doc edit 0.905 s (1 page); template edit 0.955 s (530 pages). Public 119.33 MB; generated 7.04 MB; search 1.67 MB. The Round 1 275-page first no-change rebuild was fixed and is no longer observed.
