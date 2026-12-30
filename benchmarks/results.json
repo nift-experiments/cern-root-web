@@ -1,0 +1,13 @@
+{
+ "repo": "cern-root-web",
+ "mode": "faithful",
+ "host": "local workstation (not Linode-certified)",
+ "summary": {
+  "cold": 3.389,
+  "noop": 0.431,
+  "edit": 0.367,
+  "template": 0.493
+ },
+ "details": "Local workstation medians: cold full 3.389 s (prepare 3.244 s, build 0.144 s), settled no-change 0.431 s (0 pages on settled runs; first post-cold pass rebuilt 275 release pages, recorded honestly), single doc edit 0.367 s (1 page), template edit 0.493 s (530 pages).",
+ "source": "cern-campaign/evidence"
+}
